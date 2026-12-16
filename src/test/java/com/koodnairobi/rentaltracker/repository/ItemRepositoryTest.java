@@ -87,6 +87,8 @@ class ItemRepositoryTest {
 
     @Test
     void updateStatusChangesAndPersistsTheNewStatus() {
+
+
         Item item = itemRepository.insert(owner.getId(), "Pressure washer", "Electric", 10.0);
 
         Item updated = itemRepository.updateStatus(item.getItemId(), ItemStatus.UNLISTED);
@@ -98,5 +100,9 @@ class ItemRepositoryTest {
     @Test
     void updateStatusThrowsNotFoundForMissingItem() {
         assertThrows(NotFoundException.class, () -> itemRepository.updateStatus(999, ItemStatus.RENTED));
+    }
+    @Test
+    void deliberateFailureForCiDemo() {
+        assertEquals(1, 2);
     }
 }
