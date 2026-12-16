@@ -156,3 +156,7 @@ database directly rather than trusting a method's return value alone.
   account creation vs. loading an existing one, every state transition,
   renting to an existing username reusing that record, and an already-rented
   or delisted item being rejected.
+
+## Branch Protection Test
+
+This change is being submitted through a pull request.
